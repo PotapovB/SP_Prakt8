@@ -1,0 +1,6 @@
+﻿  SP_Prakt8.cpp
+C:\Users\st310-07\Downloads\SP_Prakt8-main\SP_Prakt8.cpp(72,21): warning C4311: приведение типов: усечение указателя из "LPVOID" в "int"
+C:\Users\st310-07\Downloads\SP_Prakt8-main\SP_Prakt8.cpp(72,21): warning C4302: приведение типов: усечение из "LPVOID" к "int"
+C:\Users\st310-07\Downloads\SP_Prakt8-main\SP_Prakt8.cpp(74,28): warning C4244: аргумент: преобразование "ULONGLONG" в "unsigned int", возможна потеря данных
+C:\Users\st310-07\Downloads\SP_Prakt8-main\SP_Prakt8.cpp(99,59): warning C4312: приведение типов: преобразование из "int" в "void *" большего размера
+  SP_Prakt8.vcxproj -> C:\Users\st310-07\Downloads\SP_Prakt8-main\x64\Debug\SP_Prakt8.exe
